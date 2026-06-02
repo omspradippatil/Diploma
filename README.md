@@ -1,7 +1,6 @@
 # Diploma Course Materials
 
-Complete collection of course materials, notes, assignments, and exam papers from the Diploma in Computer Engineering program at SJCEM (Shree Jyotiba Phule College of Engineering and Management).
-
+Complete collection of course materials, notes, assignments, and exam papers from the Diploma in Computer Engineering program at SJCEM 
 ## Contents
 
 - **ITR**: Information Technology Resources and reference materials
